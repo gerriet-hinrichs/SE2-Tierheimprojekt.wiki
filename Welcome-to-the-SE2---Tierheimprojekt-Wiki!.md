@@ -1,4 +1,3 @@
-# Software Engineering II
 **Tierheimprojekt** Main Wiki
 
 ## Available Information
