@@ -7,3 +7,4 @@
 Als Teil des Praktikums haben wir die Möglichkeit, unser eigenes Softwareprojekt einzurichten. Ziel des Projektes ist es, eine Basis für die individuelle Tiervermittlung zu schaffen und dem Tierheim **Hamburger Tierschutzverein** aus Hamburg zur 
 Verfügung zu stellen.
 
+In den [Anforderungen](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Anforderungen) ist das Konzept der Tiervermittlung spezifiziert. 
