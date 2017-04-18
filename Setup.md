@@ -1,0 +1,12 @@
+- Git-Repository clonen
+- Git-Flow initialisieren: [Git-Flow Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
+  - Standart-Konfiguration verwenden (alles default)
+- IDE-Projekt über Gradle erstellen
+  - Windows:
+    - IntelliJ: `gradlew.bat idea`
+    - Eclipse: `gradlew.bat eclipse`
+  - Linux / Unix:
+    - IntelliJ: `./gradlew idea`
+    - Eclipse: `./gradlew eclipse` 
+- Erstelltes Projekt über die IDE öffnen (nicht importieren, etc.)
+- Konfiguration für die Datenbank findet sich in den Dateien im Ordner `database`. Dort befinden sich Beispieldateien für die Konfiguration.
