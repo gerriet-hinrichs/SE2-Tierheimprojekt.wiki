@@ -1,4 +1,4 @@
-**Tierheimprojekt** Main Wiki
+Welcome to the SE2   Tierheimprojekt Wiki!
 
 ## Available Information
 * Basic Information
