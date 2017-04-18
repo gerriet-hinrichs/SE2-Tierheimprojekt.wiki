@@ -1,1 +1,1 @@
-# Technology Übersicht
+# Technologie Übersicht
