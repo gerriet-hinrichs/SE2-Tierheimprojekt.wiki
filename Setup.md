@@ -1,4 +1,3 @@
-# Setup
 - Git-Repository clonen
 - Git-Flow initialisieren: [Git-Flow Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
   - Standart-Konfiguration verwenden (alles default)
