@@ -1,7 +1,9 @@
 # Software-Engineering II
-## Internship
-**Guidance:** Prof. Dr. Stefan Sarstedt
+## Praktikum
+**Praktikumsleitung:** Prof. Dr. Stefan Sarstedt
 
-**Members:** Gerriet, Karsten, Kristian, Felix, Gehui, Adrian
+**Mitglieder:** Gerriet, Karsten, Kristian, Felix, Gehui, Adrian
 
-As part of the internship, we have the possibility to set up our own software project. The goal of the project is to create a basis for the individual animal mediation and to make it available to the animal shelter **Hamburger Tierschutzverein** from Hamburg, Germany.
+Als Teil des Praktikums haben wir die Möglichkeit, unser eigenes Softwareprojekt einzurichten. Ziel des Projektes ist es, eine Basis für die individuelle Tiervermittlung zu schaffen und dem Tierheim **Hamburger Tierschutzverein** aus Hamburg zur 
+Verfügung zu stellen.
+
