@@ -18,15 +18,24 @@ Technisch Besprechung
 ***
 
 Aufgaben für die nächtsten Wochen.
+
 Userstory Map --> Gehui
+
 Unit test ----> Service Klasse Felix & Kristian
+
            |
+
            --> Client Gerriet
+
            |
+
            --> Rest service Test (soll erstmal nur recherchiert werden) Felix & Kristian
+
 Wiki anlegen Adrian
+
 Bestehende Daten ins Wiki Adrian
 
+***
 
 Github mit SonarQube verbinden: Vorgesehen für den nächsten Sprint für Felix.
 
