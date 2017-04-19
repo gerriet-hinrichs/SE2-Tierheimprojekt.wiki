@@ -23,9 +23,9 @@ Userstory Map --> Gehui
 
 Unit test ----> Service Klasse Felix & Kristian
 
-           --> Client Gerriet
+--> Client Gerriet
 
-           --> Rest service Test (soll erstmal nur recherchiert werden) Felix & Kristian
+--> Rest service Test (soll erstmal nur recherchiert werden) Felix & Kristian
 
 Wiki anlegen Adrian
 
