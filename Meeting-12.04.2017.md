@@ -23,11 +23,7 @@ Userstory Map --> Gehui
 
 Unit test ----> Service Klasse Felix & Kristian
 
-           |
-
            --> Client Gerriet
-
-           |
 
            --> Rest service Test (soll erstmal nur recherchiert werden) Felix & Kristian
 
