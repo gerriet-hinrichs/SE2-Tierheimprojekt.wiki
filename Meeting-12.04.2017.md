@@ -9,7 +9,7 @@ Inhaltliche Besprechung
 * Fragebogen vom tierheim für die Tiervermietlung rübergeschaut.
 
 Technisch Besprechung
-* Festgestellt Technick vom Website ist Joomla.
+* Festgestellt Technik vom Website ist Joomla.
 * Soll Umfragen abgespeichert werden?
 * Kosten für SSL?
 * Es soll festgestellt werden ob Trello-Karten automatisch verschoben werden können wenn man was in github was tut.
