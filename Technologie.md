@@ -2,6 +2,30 @@
 
 Webapplication
 * Backend: -> Java -> Spring Webframework (Spring Boot) -> Hibernate (SQL Datenbank)
+    * Spring Webframework(Spring Boot) [(getting started)](https://spring.io/guides/gs/serving-web-content/): 
+        * Schreiben Sie sauberen, testbaren Code für die Infrastrukturkomponenten Ihrer Wahl und erledigen Sie jede Aufgabe - ohne das Rad neu zu erfinden.
+
+    * Hibernate(SQL Datenbank) [(Tutorial)](http://hibernate.org/orm/documentation/getting-started/)
+        * Hibernate ORM ermöglicht es Entwicklern, Anwendungen, deren Daten den Anwendungsprozess überleben,  einfacher zu schreiben. Als Objekt / Relational Mapping (ORM) Framework beschäftigt sich Hibernate mit der Datenpersistenz, wie es für relationale Datenbanken (über JDBC) gilt. 
+
 * Frontend: -> HTML5 via KnockoutHTML -> Javascript via TypeScript -> CSS3 via Less
+    * HTML5
+        * KnockoutHTML [(Tutorial)](http://learn.knockoutjs.com/#/?tutorial=intro)
+            * Knockout ist eine JavaScript-Bibliothek, die Ihnen hilft, reiche, ansprechende Display- und Editor-Benutzeroberflächen mit einem sauberen, zugrunde liegenden Datenmodell zu erstellen. Jedes Mal, wenn Sie Abschnitte der Benutzeroberfläche haben, die dynamisch aktualisieren (z. B. ändern sich je nach den Aktionen des Benutzers oder wenn eine externe Datenquelle ändert), kann KO Ihnen helfen, es einfacher und pflegevoll zu implementieren.
+    * Javascript
+        * Typescript [(Tutorial)](https://www.typescriptlang.org/docs/tutorial.html)
+            * TypScript startet mit der gleichen Syntax und Semantik, die Millionen von JavaScript-Entwicklern heute kennen. Verwenden Sie vorhandenen JavaScript-Code, integrieren Sie populäre JavaScript-Bibliotheken und rufen Sie den TypScript-Code aus JavaScript auf.
+            * TypeScript kompiliert auf sauberen, einfachen JavaScript-Code, der auf jedem Browser läuft, in Node.js oder in einer JavaScript-Engine, die ECMAScript 3 (oder neuer) unterstützt.
+
+    * CSS3
+        * Less [(getting started)](http://lesscss.org/)
+            * ist ein CSS-Pre-Prozessor, was bedeutet, dass es die CSS-Sprache erweitert und Features hinzugefügt, 
+            * erlaubt Variablen, Mixins, Funktionen und viele andere Techniken 
+            * ermöglicht CSS zu erstellen, das mehr Wartbarkeit, thematisch und erweiterbar ist.
 * Backend to Frontent Kommunikation: -> REST mit JSON
+    * REST [(Tutorial)](http://www.restapitutorial.com/)
+        * 
+    * JSON
+        * Die JavaScript Object Notation, kurz JSON , ist ein kompaktes Datenformat in einer einfach lesbaren Textform zum Zweck des Datenaustauschs zwischen Anwendungen. Jedes gültige JSON-Dokument soll ein gültiges JavaScript sein und per eval() interpretiert werden können. Aufgrund kleiner Abweichungen in der Menge der erlaubten Unicode-Zeichen ist es jedoch möglich, JSON-Objekte zu erzeugen, die von einem normkonformen JavaScript-Interpreter nicht akzeptiert werden. Davon abgesehen ist JSON aber unabhängig von der Programmiersprache. Parser existieren in praktisch allen verbreiteten Sprachen.
 * System für Builds und Dependency-Management: -> Gradle
+    * Gradle
