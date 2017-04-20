@@ -7,7 +7,7 @@
 - User story map
     * [Map](https://se2tierheim.storiesonboard.com/m/tierheim)
 
-#Kommunikation
+# Kommunikation
 - Slack
     * [Kurs Kanal](https://srs-se2-ss17.slack.com/messages/C27689XR6/)
     * [Gruppen Kanal](https://srs-se2-ss17.slack.com/messages/G4P0R4CNL/)
