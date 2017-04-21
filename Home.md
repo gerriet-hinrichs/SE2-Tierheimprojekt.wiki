@@ -9,8 +9,6 @@ Willkommen zum SE2 Tierheimprojekt Wiki!
 
 * [Entscheidungen](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Entscheidungen)
 
-* [Links References](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Links-References)
-
 * [Meetings](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Meetings)
 
 * [Projektkompetenzen](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Projektkompetenzen)
