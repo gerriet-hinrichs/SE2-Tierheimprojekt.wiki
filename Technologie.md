@@ -25,7 +25,8 @@ Webapplication
 * Backend to Frontent Kommunikation: -> REST mit JSON
     * REST [(Tutorial)](http://www.restapitutorial.com/)
         * 
-    * JSON [(Tutorial)](https://www.tutorialspoint.com/json/)
+    * JSON [(Tutorial point)](https://www.tutorialspoint.com/json/)
         * Die JavaScript Object Notation, kurz JSON , ist ein kompaktes Datenformat in einer einfach lesbaren Textform zum Zweck des Datenaustauschs zwischen Anwendungen. Jedes gültige JSON-Dokument soll ein gültiges JavaScript sein und per eval() interpretiert werden können. Aufgrund kleiner Abweichungen in der Menge der erlaubten Unicode-Zeichen ist es jedoch möglich, JSON-Objekte zu erzeugen, die von einem normkonformen JavaScript-Interpreter nicht akzeptiert werden. Davon abgesehen ist JSON aber unabhängig von der Programmiersprache. Parser existieren in praktisch allen verbreiteten Sprachen.
 * System für Builds und Dependency-Management: -> Gradle
-    * Gradle
+    * Gradle [(tutorial point)](http://www.tutorialspoint.com/gradle/) [(tutorial)](http://www.vogella.com/tutorials/Gradle/article.html)
+        * Gradle ist ein Open-Source Allzweck-Build-Management-System. Es ist auf ANT, Maven und Lvy Repositories aufgebaut. Es unterstützt Groovy basierte Domain Specific Language (DSL) über XML.
