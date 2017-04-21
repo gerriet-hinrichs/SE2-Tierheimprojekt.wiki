@@ -14,4 +14,11 @@
 
 # Technik
 - [Git-Flow Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
+- [Spring Webframework(Spring Boot)](https://spring.io/guides/gs/serving-web-content/)
+- [Hibernate(SQL Datenbank)](http://hibernate.org/orm/documentation/getting-started/)
+- [KnockoutHTML](http://learn.knockoutjs.com/#/?tutorial=intro)
+- [JSON](https://www.tutorialspoint.com/json/)
+- [Less](http://lesscss.org/)
+- [REST](http://www.restapitutorial.com/)
+- [Gradle](http://www.vogella.com/tutorials/Gradle/article.html)
 weitere folgen
