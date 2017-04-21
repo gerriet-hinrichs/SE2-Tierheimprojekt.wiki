@@ -25,7 +25,7 @@ Webapplication
 * Backend to Frontent Kommunikation: -> REST mit JSON
     * REST [(Tutorial)](http://www.restapitutorial.com/)
         * 
-    * JSON
+    * JSON [(Tutorial)](https://www.tutorialspoint.com/json/)
         * Die JavaScript Object Notation, kurz JSON , ist ein kompaktes Datenformat in einer einfach lesbaren Textform zum Zweck des Datenaustauschs zwischen Anwendungen. Jedes gültige JSON-Dokument soll ein gültiges JavaScript sein und per eval() interpretiert werden können. Aufgrund kleiner Abweichungen in der Menge der erlaubten Unicode-Zeichen ist es jedoch möglich, JSON-Objekte zu erzeugen, die von einem normkonformen JavaScript-Interpreter nicht akzeptiert werden. Davon abgesehen ist JSON aber unabhängig von der Programmiersprache. Parser existieren in praktisch allen verbreiteten Sprachen.
 * System für Builds und Dependency-Management: -> Gradle
     * Gradle
