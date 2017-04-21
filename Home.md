@@ -1,7 +1,7 @@
 Willkommen zum SE2 Tierheimprojekt Wiki!
 
+
 ## Übersicht
-* [Home](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki)
 
 * [Anforderungen](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Anforderungen)
 
