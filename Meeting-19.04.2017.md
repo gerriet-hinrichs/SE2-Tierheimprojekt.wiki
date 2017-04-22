@@ -1,6 +1,6 @@
 ## Protokoll
 
-**Beginn des Protokolls von Felix Koch**
+**Protokollführer Felix Koch**
 
 Unfertige Aufgaben:
 * Tierheimmitarbeiter im Urlaub 
@@ -11,6 +11,10 @@ Unfertige Aufgaben:
 -> Andere möglichkeit finden und nutzen, Priorität erhöht
 
 Neue Aufgaben:
+* Über REST informieren und Funtionsbeispiel erstellen
+* Wiki in einigen Punkten ergänzen
+* SonarQube über Gradle in das Projekt einbinden
+* Codestylesheets informieren
 
 Nächster Milestone:
 * Di, 09.05.2017
