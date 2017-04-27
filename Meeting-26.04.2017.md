@@ -1,6 +1,6 @@
 **Protokollführer Kristian Exß**
 
-Kooperation mit dem Tierheim eingestellt und Hinrich kommuniziert dies mit Sarstedt.
+Kooperation mit dem Tierheim eingestellt und Gerriet kommuniziert dies mit Sarstedt.
 Karsten soll Details zur Storymap hinzufügen.
 
 REST Test Example besprochen und Gerriet erklärte wie die Tests Spring nutzen können.
