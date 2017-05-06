@@ -14,6 +14,7 @@ Rest Testexample wurde mit Developer-Branch gemerged.
 
 Gerriet übernimmt Aufräumen der Readme-Datei.
 
+[[https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/blob/master/wiki/pictures/Datenbank.png|alt=Datenbank]]
 
 **API Ablauf Fragen und Antworten:**
 (01) GET/Question/first  <-  Frage mit Antworten
@@ -33,3 +34,6 @@ Gerriet übernimmt Aufräumen der Readme-Datei.
 
 POST = Update, PUT = Create
 
+[[https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/blob/master/wiki/pictures/Fachliches%20Datenmodell.png|alt=FachlichesDatenmodell]]
+
+(Bei www.draw.io werden die Methodenköpfe angezeigt, bei den Exporten als .png nicht)
