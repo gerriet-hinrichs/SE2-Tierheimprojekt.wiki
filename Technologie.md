@@ -32,6 +32,10 @@ Webapplication
         * Gradle ist ein Open-Source Allzweck-Build-Management-System. Es ist auf ANT, Maven und Lvy Repositories aufgebaut. Es unterstützt Groovy basierte Domain Specific Language (DSL) über XML.
 
 
+* Coding Styles
+    * [html/css guide](https://google.github.io/styleguide/htmlcssguide.html)
+    * [javescript](https://google.github.io/styleguide/jsguide.html)
+    * [Installing the google style settings in intellij and eclipse](https://github.com/HPI-Information-Systems/Metanome/wiki/Installing-the-google-styleguide-settings-in-intellij-and-eclipse)
 
 
 
