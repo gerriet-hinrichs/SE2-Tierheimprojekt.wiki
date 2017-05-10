@@ -8,6 +8,8 @@
 
 [Meetings](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Meetings)
 
+[Moqups](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Moqups)
+
 [Projektkompetenzen](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Projektkompetenzen)
 
 [Setup](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Setup)
