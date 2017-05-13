@@ -10,4 +10,4 @@
 
 [Meeting 03.05.2017](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Meeting-03.05.2017)
 
-[Meilensteinmeeting 09.05.2017](https://github.comgerriet-hinrichs/SE2-Tierheimprojekt/wiki/Meilensteinmeeting-09.05.2017)
+[Meilensteinmeeting 09.05.2017](https://github.com/gerriet-hinrichs/SE2-Tierheimprojekt/wiki/Meilensteinmeeting-9.05.2017)
