@@ -18,6 +18,8 @@
 
 # Programmierstil
 * Sonarqube
+# Code Sprache
+* English
 
 # Protokollführung
 * Protokolle noch mal durchgehen.
